@@ -4,6 +4,9 @@ Evaluate an LLM agent, improve its prompts with ReAPO, and compare the result on
 data. This repository also contains the code, agents and released prompts for
 *Simplicity is Enough: ReAct Agents for Prompt Optimization* (NeurIPS 2026).
 
+**Paper:** [arXiv:2611.36061](https://arxiv.org/abs/2611.36061) ·
+**Poster:** [NeurIPS 2026 virtual poster](https://neurips.cc/virtual/2026/loc/sydney/poster/150401)
+
 | Your goal | Start here |
 |---|---|
 | Reproduce the paper's evaluations | [Reproduce the paper](#reproduce-the-paper) |
@@ -244,7 +247,10 @@ uv run pyright src tests scripts
                Li, Bai and Maria, Cosmin and Anghelina, Ion and
                Religa, Tomasz Lukasz and Bobolea, Dragos H},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  year      = {2026},
+  eprint    = {2611.36061},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2611.36061}
 }
 ```
 
